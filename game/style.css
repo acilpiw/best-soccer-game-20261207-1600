@@ -1,0 +1,138 @@
+/* Lantern League shell: the canvas is the stadium, this is just the frame. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #141a30;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#stage {
+  position: relative;
+  width: min(100vw, calc(100vh * 16 / 9));
+  margin: 0 auto;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #1b2340;
+  cursor: crosshair;
+}
+
+#overlay {
+  position: absolute;
+  left: 50%;
+  top: 52%;
+  transform: translate(-50%, -50%);
+  width: min(620px, 88%);
+  padding: 26px 34px 22px;
+  text-align: center;
+  color: #f4f1de;
+  background: rgba(13, 18, 38, 0.92);
+  border: 2px solid rgba(255, 209, 102, 0.75);
+  border-radius: 22px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+}
+
+#overlay[hidden] {
+  display: none;
+}
+
+#kicker {
+  margin: 0 0 6px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #ffd166;
+}
+
+#overlay-title {
+  margin: 0;
+  font-size: 52px;
+  line-height: 1.02;
+  font-weight: 900;
+}
+
+#overlay-title span {
+  color: #0fb5a8;
+}
+
+#overlay-text {
+  margin: 14px auto 18px;
+  max-width: 520px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: rgba(244, 241, 222, 0.9);
+}
+
+#overlay-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+#overlay-buttons button {
+  border: 0;
+  border-radius: 999px;
+  padding: 11px 20px;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  color: #f4f1de;
+  background: #2a3358;
+  transition: transform 120ms ease, background 120ms ease;
+}
+
+#overlay-buttons button:hover,
+#overlay-buttons button:focus-visible {
+  background: #374273;
+  transform: translateY(-1px);
+}
+
+#start-btn {
+  color: #17203a;
+  background: #ffd166;
+}
+
+#start-btn:hover,
+#start-btn:focus-visible {
+  background: #ffdd8f;
+}
+
+#keys {
+  margin: 16px 0 0;
+  font-size: 13px;
+  line-height: 1.9;
+  color: rgba(244, 241, 222, 0.75);
+}
+
+kbd {
+  padding: 1px 7px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-bottom-width: 2px;
+  background: rgba(255, 255, 255, 0.08);
+  font-family: ui-monospace, monospace;
+  font-size: 12px;
+  color: #ffffff;
+}
+
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

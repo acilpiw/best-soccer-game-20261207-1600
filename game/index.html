@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern League: Rooftop Derby</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%23ffd166'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Lantern League rooftop soccer: seven a side, Lanterns in teal against Harbour in coral"></canvas>
+
+  <section id="overlay">
+    <p id="kicker">Seven a side · one floodlit roof · ninety scaled minutes</p>
+    <h1 id="overlay-title">Lantern League<br><span>Rooftop Derby</span></h1>
+    <p id="overlay-text">
+      Run the teal <strong>Lanterns</strong> against the coral <strong>Harbour</strong> side.
+      Pass into space, press in pairs, watch the stamina bar under your player,
+      and pick your corner before the clock runs out.
+    </p>
+    <div id="overlay-buttons">
+      <button id="start-btn" type="button">Kick off</button>
+      <button id="difficulty-btn" type="button">Difficulty: Amateur</button>
+      <button id="length-btn" type="button">Match: 2 minutes (90 on the clock)</button>
+    </div>
+    <p id="keys">
+      <kbd>WASD</kbd> move · <kbd>Shift</kbd> sprint · <kbd>Space</kbd> pass / tackle ·
+      <kbd>J</kbd> through ball · hold <kbd>K</kbd> or mouse to shoot · mouse aims ·
+      <kbd>Q</kbd> switch player · <kbd>P</kbd> pause · <kbd>M</kbd> sound
+    </p>
+  </section>
+
+  <p id="status" role="status" aria-live="polite"></p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
